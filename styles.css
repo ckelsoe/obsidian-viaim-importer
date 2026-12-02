@@ -1,0 +1,170 @@
+.viaim-importer-list {
+	max-height: 50vh;
+	overflow-y: auto;
+	margin-bottom: var(--size-4-3);
+}
+
+.viaim-importer-row {
+	display: flex;
+	align-items: center;
+	gap: var(--size-4-3);
+	padding: var(--size-4-2) 0;
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.viaim-importer-row-main {
+	display: flex;
+	align-items: center;
+	gap: var(--size-4-3);
+	flex: 1;
+	min-width: 0;
+	cursor: pointer;
+}
+
+.viaim-importer-row.is-ignored .viaim-importer-row-text {
+	opacity: 0.55;
+}
+
+.viaim-importer-row-text {
+	flex: 1;
+	min-width: 0;
+}
+
+.viaim-importer-row-meta {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.viaim-importer-badge {
+	font-size: var(--font-ui-smaller);
+	padding: 0 var(--size-4-2);
+	border-radius: var(--radius-s);
+	background: var(--background-modifier-hover);
+	white-space: nowrap;
+}
+
+.viaim-importer-badge-new,
+.viaim-importer-badge-update {
+	color: var(--text-accent);
+}
+
+.viaim-importer-badge-not-ready {
+	color: var(--text-faint);
+}
+
+.viaim-importer-error {
+	color: var(--text-error);
+}
+
+.viaim-importer-settings-footer {
+	justify-content: center;
+	text-align: center;
+	opacity: 0.8;
+}
+
+.viaim-importer-footer-inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: var(--size-4-2);
+}
+
+.viaim-importer-footer-link {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--size-4-2);
+	white-space: nowrap;
+}
+
+.viaim-importer-footer-separator {
+	color: var(--text-faint);
+}
+
+.viaim-importer-choice,
+.viaim-importer-filters {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--size-4-2) var(--size-4-4);
+	margin-bottom: var(--size-4-2);
+}
+
+.viaim-importer-choice label,
+.viaim-importer-filters label {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--size-4-1);
+	cursor: pointer;
+}
+
+.viaim-importer-count,
+.viaim-importer-empty {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.viaim-importer-failures li {
+	margin-bottom: var(--size-4-1);
+}
+
+/* Settings: a row whose controls sit full width under its description. */
+.viaim-importer-stacked-row {
+	flex-wrap: wrap;
+}
+
+.viaim-importer-stacked-row .setting-item-info {
+	flex-basis: 100%;
+	margin-bottom: var(--size-4-2);
+}
+
+.viaim-importer-stacked-row .setting-item-control {
+	flex-basis: 100%;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+	gap: var(--size-4-1);
+}
+
+.viaim-importer-stacked-row .setting-item-control input[type='text'] {
+	flex: 1 1 100%;
+}
+
+.viaim-importer-template-doc ul {
+	margin: var(--size-4-1) 0;
+}
+
+.viaim-importer-template-preview {
+	flex-basis: 100%;
+	white-space: pre-wrap;
+	color: var(--text-muted);
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+}
+
+.viaim-importer-frontmatter-rows {
+	flex-basis: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-1);
+}
+
+.viaim-importer-frontmatter-row {
+	display: flex;
+	align-items: center;
+	gap: var(--size-4-2);
+}
+
+.viaim-importer-frontmatter-row input[type='text'] {
+	flex: 1;
+}
+
+.viaim-importer-frontmatter-keep {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--size-4-1);
+}
+
+.viaim-importer-ribbon-preview {
+	display: inline-flex;
+	color: var(--text-muted);
+}

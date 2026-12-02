@@ -1,0 +1,83 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`viaim note output > matches the stored format 1`] = `
+"---
+viaim-id: "4d4b0c1e00004000800000000000000a"
+viaim-url: "https://web.viaim.ai/cloud/workspace"
+date: 2026-11-03
+start-time: "2026-11-03T21:37:21+00:00"
+end-time: "2026-11-03T22:13:57+00:00"
+duration-seconds: 2196
+duration: "37m"
+speakers: [Speaker 1, Speaker 2]
+source: viaim
+viaim-version-ms: 1793744425000
+---
+
+<!-- viaim:managed:start -->
+
+# 2026-11-03 Weekly planning
+
+[Open in viaim →](https://web.viaim.ai/cloud/workspace)
+
+## Summary
+
+### Overview of the call
+
+A short planning call.
+
+#### Decisions
+- Agreed the plan
+
+## Mind map
+
+- Weekly planning
+	- Opening
+		- Agenda shared
+	- Planning
+		- Plan for the week
+
+## To-dos
+
+- [ ] Send the agenda
+- [x] Book the room
+
+## Highlights
+
+### The plan holds
+
+Nothing moved.
+
+## Real-time Summary
+
+### Opening
+
+- Hello
+
+### Planning
+
+- Plan
+
+---
+
+#### Transcript
+
+##### Chapters
+
+- [[#00:01 Opening|**[00:01]** Opening]]
+- **[01:47]** Planning
+
+^viaim-chapters
+
+---
+
+##### 00:01 Opening
+
+[[#^viaim-chapters|Back to Chapters]]
+
+**[00:01]** Speaker 1: Good morning.
+**[00:03]** Speaker 2: Morning, let us start.
+
+<!-- viaim:managed:end -->
+"
+`;
