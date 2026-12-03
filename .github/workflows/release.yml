@@ -11,7 +11,7 @@ permissions:
   attestations: write
 
 env:
-  PLUGIN_NAME: {{PLUGIN_ID}}
+  PLUGIN_NAME: viaim-importer
 
 jobs:
   build:
