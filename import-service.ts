@@ -335,7 +335,9 @@ export class ImportService {
 				if (cancelled()) break;
 				const stored = await this.storedFingerprint(record.path);
 				if (cancelled()) break;
-				if (fetched.fingerprint !== stored) {
+				// Version 0 is core's stale mark: a step after the write (the audio)
+				// failed, so import again even when the text has not changed.
+				if (fetched.fingerprint !== stored || record.versionMs === 0) {
 					changed.add(recording.id);
 					this.prefetched.set(recording.id, fetched);
 					continue;

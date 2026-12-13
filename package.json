@@ -1,6 +1,6 @@
 {
 	"name": "viaim-importer",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Import viaim recordings, transcripts, summaries and mind maps into notes.",
 	"main": "main.js",
 	"type": "module",
@@ -80,6 +80,6 @@
 		}
 	},
 	"dependencies": {
-		"obsidian-recording-importer-core": "github:ckelsoe/obsidian-recording-importer-core#v0.2.1"
+		"obsidian-recording-importer-core": "github:ckelsoe/obsidian-recording-importer-core#v0.3.3"
 	}
 }
