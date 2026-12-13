@@ -119,6 +119,19 @@ describe('checkForChanges', () => {
 		expect(frontmatter['b.md']?.['viaim-version-ms']).toBeUndefined();
 	});
 
+	it('imports again a note core marked stale (version 0), even with the same content', async () => {
+		const { service } = setup({ 'a.md': fpSame('a') });
+		const idx = index({ a: 'a.md' });
+		idx.byId.set('a' as RecordingId, { path: 'a.md', versionMs: 0 });
+		const check = await service.checkForChanges(
+			[rec('a')],
+			choice,
+			idx,
+			() => false,
+		);
+		expect([...check.changed]).toEqual(['a']);
+	});
+
 	it('stops when cancelled', async () => {
 		const { service } = setup({ 'a.md': 'x' });
 		const check = await service.checkForChanges(

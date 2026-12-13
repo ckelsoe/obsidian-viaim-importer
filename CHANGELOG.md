@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-13
+
+viaim Importer is now stable. Version 1.0.0 brings one fix; nothing else changes in use.
+
+### Fixed
+
+- **Audio missing after a sign-in problem during an import.** When your viaim sign-in expired while the plugin fetched a recording's audio, the note was saved without its audio, and no later sync or import brought the audio in. The note is now marked for update: after you fix the sign-in, automatic sync imports it again with its audio, and the import window lists it as an update.
+
+### Changed
+
+- Uses version 0.3.3 of the shared recording importer library.
+
 ## [0.1.0] - 2026-12-03
 
 ### Added
